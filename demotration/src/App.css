@@ -1,0 +1,24 @@
+.container{
+  height: 100%;
+  display:grid;
+  grid-template-columns:12fr 50fr; 
+  grid-template-rows:80px 600px 90px ;
+  grid-column: 2 /-1;
+
+}
+
+.Header{
+ grid-column-start: 2;
+ grid-column-end:-1;
+}
+ .footer{
+ grid-column-start:1 ;
+ grid-column-end: -1;
+}
+
+.content{
+ grid-column: 2 /-1;
+}
+.menu{
+ grid-row: 1 /3;
+} 
